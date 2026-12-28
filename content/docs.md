@@ -6,8 +6,8 @@ description: "Every screen of Roulibrr and what each button does. The numbers in
 ## Getting started
 
 1. **Wake your devices.** Turn the pedals so your trainer wakes up, and put on your heart rate strap.
-2. **Connect them.** On the home screen, pick **Devices** and connect your trainer or power meter. See [Devices](#devices).
-3. **Set your FTP.** Open **Profile** and enter your weight and FTP, or take the FTP test. Every workout target follows your FTP. See [Profile](#profile).
+2. **Connect them.** On the home screen, pick the devices in the [checklist](#home), top right, and connect your trainer or power meter. See [Devices](#devices).
+3. **Set your FTP.** Pick your rider in the checklist to open **Profile**, and enter your weight and FTP, or take the FTP test. Every workout target follows your FTP. See [Profile](#profile).
 4. **Ride.** Pick **Ride** for a free ride, or start a workout from **Workouts** or a route from **Routes**.
 
 You don't have a trainer? **Try the demo** on the home screen rides with a simulated trainer.
@@ -15,30 +15,34 @@ You don't have a trainer? **Try the demo** on the home screen rides with a simul
 ## Home
 
 {{< shot "home" "The home screen" >}}
-1020 24 236 46
-1020 77 88 45
-1116 77 88 45
-1212 77 45 45
-425 252 430 72
-438 327 404 58
-438 395 404 58
-438 463 404 58
-438 531 404 58
-982 651 127 45
-1121 651 89 45
+966 24 290 33
+972 58 278 90
+972 154 278 52
+438 260 404 58
+438 328 404 58
+438 396 404 58
+438 464 404 58
+438 532 404 58
+859 651 127 45
+998 651 88 45
+1098 651 108 45
 {{< /shot >}}
 
-1. **Trainer status.** Shows which trainer is connected. Pick it to open [Devices](#devices).
-2. **Profile.** Your name, weight, FTP, units, language, sound and graphics. See [Profile](#profile).
-3. **Devices.** Connect your trainer, power meter, cadence sensor, heart rate strap and controller.
-4. **Rider.** The active rider's tile. Pick it to switch rider: see [Who's riding?](#whos-riding).
-5. **Ride.** Starts a free ride now.
-6. **Workouts.** The workout library, your own workouts and your favourites. The number is how many workouts there are.
-7. **Routes.** Real roads with their real gradient. The number is how many routes there are.
-8. **History.** Your past rides. The number is how many rides you have.
-9. **My rider.** Change how your rider looks. See [My rider](#my-rider).
-10. **Try the demo.** Rides with a simulated trainer, so you can try the app without one. Nothing is saved.
-11. **Credits.** Who made the app, and the licences.
+1. **Checklist.** Says **Ready to ride**, or how many things to check: see below.
+2. **Devices.** The devices you use, and whether each is connected. Pick it to open [Devices](#devices).
+3. **Rider.** The active rider's tile, FTP, weight and W/kg. Pick it to open [Profile](#profile), with your units, language, sound and graphics, and **Switch rider**.
+4. **Ride.** Starts a free ride now.
+5. **Workouts.** The workout library, your own workouts and your favourites. The number is how many workouts there are.
+6. **Routes.** Real roads with their real gradient. The number is how many routes there are.
+7. **History.** Your past rides. The number is how many rides you have.
+8. **My rider.** Change how your rider looks. See [My rider](#my-rider).
+9. **Try the demo.** Rides with a simulated trainer, so you can try the app without one. Nothing is saved.
+10. **Credits.** Who made the app, and the licences.
+11. **User guide.** Opens this page.
+
+Two things count as **things to check**: no trainer or power meter is connected, or your FTP is still the default 200 W. A heart rate strap, a cadence sensor or a controller that is off is listed, but doesn't count. You can always start a ride, whatever the checklist says.
+
+When the app starts, it looks for the devices you used before for 30 seconds, and the checklist shows **Connecting...** for them. Switch a device on later and it still connects by itself.
 
 If the app closed during a ride, the home screen offers to **continue** that ride, **save** it, or **discard** it.
 
@@ -234,8 +238,8 @@ To change a workout from the library, edit a copy of it.
 Draw your own route on the real roads of a map pack. Open it with **New route**, or **Edit** on a route you drew, in [Routes](#routes).
 
 {{< shot "route-editor" "The route editor" >}}
-80 98 882 60
-976 98 224 48
+80 98 865 60
+959 98 241 48
 80 171 1120 392
 86 176 238 22
 80 575 1120 64
@@ -390,7 +394,7 @@ Older Tacx trainers without FTMS, such as the Vortex, Flow, Bushido, Genius, Neo
 
 ### Who's riding?
 
-**Switch rider**, or the rider's tile on Home, opens this screen. It also shows when the app starts with 2 or more riders.
+**Switch rider** in [Profile](#profile) opens this screen. It also shows when the app starts with 2 or more riders.
 
 {{< shot "profile-picker" "Who's riding? The rider tiles and Add rider" >}}
 406 229 302 205
