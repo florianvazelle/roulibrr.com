@@ -4,10 +4,12 @@
     - "**Vrais parcours** : Alpe d'Huez, Mont Ventoux, Lac d'Annecy et Chianti"
     - "Un **éditeur de parcours** : tracez votre propre parcours sur les vraies routes d'une carte"
     - "**Records en col** et profil d'altitude avec la carte du parcours"
+    - "**Course contre le fantôme** de votre meilleure sortie sur un parcours"
+    - "**Niveaux, séries de semaines, médailles** et une mission chaque mois"
     - "Pause et reprise automatiques, et **reprise après un plantage** là où vous en étiez"
 - title: Séances
   items:
-    - "**22 séances**, de la zone 2 au seuil et au sweet spot"
+    - "**23 séances**, de la zone 2 au seuil et au sweet spot"
     - "Le **mode ERG** tient la puissance cible pour vous, en séance comme en sortie libre"
     - "Un **éditeur de séances** avec des blocs constants, en rampe et libres"
     - "**Import de séances .zwo, .erg, .mrc et .fit**"

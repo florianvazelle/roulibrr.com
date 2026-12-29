@@ -18,7 +18,7 @@ You don't have a trainer? **Try the demo** on the home screen rides with a simul
 966 24 290 33
 972 58 278 90
 972 154 278 52
-438 260 404 58
+424 252 432 74
 438 328 404 58
 438 396 404 58
 438 464 404 58
@@ -30,7 +30,7 @@ You don't have a trainer? **Try the demo** on the home screen rides with a simul
 
 1. **Checklist.** Says **Ready to ride**, or how many things to check: see below.
 2. **Devices.** The devices you use, and whether each is connected. Pick it to open [Devices](#devices).
-3. **Rider.** The active rider's tile, FTP, weight and W/kg. Pick it to open [Profile](#profile), with your units, language, sound and graphics, and **Switch rider**.
+3. **Rider.** The active rider's tile, FTP, weight and W/kg, and a flame with your [week streak](#progress-tab). Pick it to open [Profile](#profile), with your units, language, sound and graphics, and **Switch rider**.
 4. **Ride.** Starts a free ride now.
 5. **Workouts.** The workout library, your own workouts and your favourites. The number is how many workouts there are.
 6. **Routes.** Real roads with their real gradient. The number is how many routes there are.
@@ -40,7 +40,7 @@ You don't have a trainer? **Try the demo** on the home screen rides with a simul
 10. **Credits.** Who made the app, and the licences.
 11. **User guide.** Opens this page.
 
-Two things count as **things to check**: no trainer or power meter is connected, or your FTP is still the default 200 W. A heart rate strap, a cadence sensor or a controller that is off is listed, but doesn't count. You can always start a ride, whatever the checklist says.
+Two things count as **things to check**: no trainer or power meter is connected, or your FTP is still the default 200 W. A heart rate strap, a cadence sensor or a controller that is off is listed, but doesn't count. You can always start a ride, whatever the checklist says. While your FTP is the default, Home also offers the 20-minute ramp test from time to time: pick **Later** to skip it.
 
 When the app starts, it looks for the devices you used before for 30 seconds, and the checklist shows **Connecting...** for them. Switch a device on later and it still connects by itself.
 
@@ -50,7 +50,7 @@ If the app closed during a ride, the home screen offers to **continue** that rid
 
 The ride starts on your first pedal strokes. It pauses by itself when you stop pedalling, and goes on when you pedal again.
 
-{{< shot "ride" "Riding a climb on the Chianti route" >}}
+{{< shot "ride" "Riding a climb on the Chianti route, just behind the ghost of the best ride" >}}
 16 16 284 45
 406 27 144 127
 560 27 314 50
@@ -65,14 +65,24 @@ The ride starts on your first pedal strokes. It pauses by itself when you stop p
 1. **Pause, Lap, Finish.** **Pause** stops the clock. **Lap** starts a new lap. **Finish** ends the ride: hold it down until it fills, so you can't end a ride by mistake.
 2. **Power.** Your power in watts, as a % of your FTP and in W/kg. The tile's colour and the bar under it show your power zone.
 3. **Speed, cadence, time and distance.** Your heart rate shows here too once a strap sends it.
-4. **Climb.** How far it is to the top of the climb, how many metres are left to climb, and the climb's profile with where you are on it.
+4. **Climb.** How far it is to the top of the climb, how many metres are left to climb, the climb's profile with where you are on it, and its [category](#climb-categories).
 5. **Camera, Settings, Help.** **Camera** switches the camera view. **Settings** pauses the ride and opens the sound and graphics settings. **?** lists the keyboard keys.
-6. **Lap card.** The lap time, your best time on this lap, the distance left, the route map with your position, and the gradient of the road.
+6. **Lap card.** The lap time, your best time on this lap, the distance left, the route map with your position, the gradient of the road, and the gap to your [best ride](#race-your-best-ride) of this route.
 7. **ERG.** Off: the trainer follows the road. On: it holds a power you choose. See [ERG on a free ride](#erg-on-a-free-ride).
 8. **Gear.** With virtual shifting on, your gear out of 24. Use **+** and **−**, your controller, or the arrow keys to shift.
 9. **Power chart.** Your power over the ride, against your FTP line.
 
 On a route, a **sprint** against a rival can show up on the way.
+
+### Race your best ride
+
+On a route you've already finished, a see-through rider, your **ghost**, replays your fastest saved ride of it from the start. The lap card says how far **ahead of your best** or **behind your best** you are, and the end of the route gives the final gap. During a sprint, the sprint rival takes the ghost's place.
+
+Rides you saved before count too. Delete a ride from [History](#history) and the ghost follows your next best one.
+
+### Climb categories
+
+Climbs are marked from **4**, the easiest, to **1**, then **HC** for the hardest. The more a climb goes up, the harder its category; a climb of less than 80 m gets none. You see them on the climb's profile, on the route's elevation profile, and in the [route editor](#route-editor).
 
 ### Before you start
 
@@ -90,7 +100,7 @@ On a route, a **sprint** against a rival can show up on the way.
 
 Turn on **ERG** to hold a steady power whatever the road does. It needs a trainer the app can control, and it's off at the start of every ride.
 
-{{< shot "ride-erg" "Holding 180 W with ERG on a climb" >}}
+{{< shot "ride-erg" "Holding 190 W with ERG on a climb" >}}
 386 27 183 127
 990 411 104 45
 990 472 262 122
@@ -140,18 +150,39 @@ During a ride, press the **?** button or the `?` key to see the keys:
 
 ### Controller buttons
 
-With a Zwift controller connected, the list of keys shows its buttons too. They do the same as the keys:
+With a Zwift Ride, Click v2 or Play connected, the ride screen shows each button on the control it works, so you can run the whole ride from the handlebar. In a small window, a line at the bottom lists them while the controls are hidden.
 
-| Button | What it does |
-|---|---|
-| Shift buttons, **+** and **−**, up and down arrows, **Y** and **B** | Harder and easier |
-| **A** or the right arrow | Pause or resume the ride |
-| **Z** | Start a new lap |
-| Left arrow | Next camera view |
+{{< shot "ride-controller" "The ride screen with a Zwift Ride connected: each control carries its button" >}}
+16 16 290 56
+1092 16 58 56
+990 385 116 57
+1204 470 54 104
+{{< /shot >}}
 
+1. **A** pauses, **Z** starts a lap, and holding **A** finishes the ride.
+2. **Left arrow** changes the camera view.
+3. **Y** turns ERG on or off.
+4. **Up** and **down arrows** shift, like the shift buttons.
+
+All the buttons:
+
+| What it does | Ride and Click v2 | Play, left half | Play, right half |
+|---|---|---|---|
+| Harder | Shift buttons or **+**, up arrow | Up arrow | Side button |
+| Easier | Shift buttons or **−**, down arrow | Side button | **B** |
+| Pause or resume the ride | **A** | Right arrow | **A** |
+| Finish the ride | Hold **A** for 2 seconds | Hold the right arrow for 2 seconds | Hold **A** for 2 seconds |
+| Start a new lap | **Z** | – | **Z** |
+| Next camera view | Left arrow | Left arrow | – |
+| Turn ERG on or off | **Y** | Down arrow | **Y** |
+| Skip a workout block | Hold the right arrow for 1 second | – | – |
+| Add a minute to a workout block | **B** | – | – |
+
+- **Zwift Click v2**: connect its **right** half. It has **+** (harder), **B** (easier), **A** (pause, hold to finish), **Y** (ERG) and **Z** (lap). The left half adds the other buttons in the table, but Zwift locks it: unless you connected it in the Zwift app recently, it stops working after about a minute.
 - **Zwift Click** (the first one) only has **+** and **−**.
-- **Zwift Play** connects one half at a time. The left half has pause and camera, the right half has pause and lap.
-- **OpenBikeControl** controllers shift, pause, start laps and change the camera on the buttons you set up on the controller or in its app. The buttons of a smart bike that uses OpenBikeControl work too.
+- **Zwift Play** connects one half at a time. Its buttons show after you press one for the first time.
+- **OpenBikeControl** controllers, and the BikeControl app on a phone, use the buttons you set up on the controller or in its app. They shift or pick a gear, pause, start laps, change the camera, look around, skip a workout block or go back one, turn ERG on or off, hide the HUD or the map, and take a screenshot. Outside a ride they move through the menus. Skipping needs no hold. The buttons of a smart bike that uses OpenBikeControl work too.
+- **BikeControl on a phone**: choose **OpenBikeControl Compatible** as its trainer app, on another device, over Bluetooth. If the phone is paired with your Linux computer, Roulibrr doesn't list it: remove the pairing first, and search again.
 
 ## Workouts
 
@@ -227,7 +258,7 @@ To change a workout from the library, edit a copy of it.
 1. **New route** opens the [route editor](#route-editor) to draw your own route. It needs a map pack with roads: until you add one, the button stays greyed out.
 2. **Import GPX** adds your own route from a `.gpx` file. A file without elevation data is ridden flat.
 3. **Import map pack** adds a map pack: the real terrain and roads around routes. Releases that include packs have them as `.ridepack` files on the [releases page](https://github.com/florianvazelle/Roulibrr/releases). Not in the web version. A message near the bottom says whether it worked.
-4. **Route.** Its length, how much climbing it has, whether it comes with the app (**bundled**), you imported it, or you drew it (**drawn**), and **real terrain** when a map pack covers it. Pick a route to select it; pick it again to ride it.
+4. **Route.** Its length, how much climbing it has, and icons for the rest: a mountain for **real terrain** when a map pack covers it, then a box for a route that comes with the app (**bundled**), an arrow for one you **imported**, or a pencil for one you drew (**drawn**). Hold the mouse over an icon to read its name. Pick a route to select it; pick it again to ride it.
 5. **Edit** opens a route you drew in the route editor. Routes you imported or drew also have a **Delete** button.
 6. **Map packs** you added, with their size. **Delete** removes one.
 7. **Credits** for the map and elevation data.
@@ -238,7 +269,8 @@ To change a workout from the library, edit a copy of it.
 Draw your own route on the real roads of a map pack. Open it with **New route**, or **Edit** on a route you drew, in [Routes](#routes).
 
 {{< shot "route-editor" "The route editor" >}}
-80 98 865 60
+80 98 424 60
+519 98 424 60
 959 98 241 48
 80 171 1120 392
 86 176 238 22
@@ -249,13 +281,14 @@ Draw your own route on the real roads of a map pack. Open it with **New route**,
 {{< /shot >}}
 
 1. **Name** of the route.
-2. **Distance and climbing** of the route so far.
-3. **Map.** Tap or click to add a point: the route, in green, follows the roads from the last point to it. The start is the white dot. Drag to move the map, and zoom with the mouse wheel, a pinch, **+** and **−**, or the shoulder buttons of a controller.
-4. **Road level.** Zoomed out, the route follows the big roads only. Zoom in to about the size of a département to draw on every road. If a point can't be added, a message at the bottom of the map says why, for example **No road near this point** or **Too far for one leg: add a point in between**.
-5. **Elevation profile** of the route, from the map pack's terrain.
-6. **Undo** removes the last point. **Clear** removes every point, after you confirm.
-7. **Save** keeps the route in your list and goes back to Routes. It needs a name and at least two points.
-8. **Ride** saves the route and starts riding it.
+2. **Find a place.** Type the name of a town or village and pick it in the list: the map moves there. It adds no point. Accents, hyphens and a small typo don't matter.
+3. **Distance and climbing** of the route so far.
+4. **Map.** Tap or click to add a point: the route, in green, follows the roads from the last point to it. The start is the white dot. Drag to move the map, and zoom with the mouse wheel, a pinch, **+** and **−**, or the shoulder buttons of a controller.
+5. **Road level.** Zoomed out, the route follows the big roads only. Zoom in to about the size of a département to draw on every road. If a point can't be added, a message at the bottom of the map says why, for example **No road near this point** or **Too far for one leg: add a point in between**.
+6. **Elevation profile** of the route, from the map pack's terrain, with its [climb categories](#climb-categories).
+7. **Undo** removes the last point. **Clear** removes every point, after you confirm.
+8. **Save** keeps the route in your list and goes back to Routes. It needs a name and at least two points.
+9. **Ride** saves the route and starts riding it.
 
 With a keyboard or controller, press **Enter** (A) on the map to take it. Then the arrows or the stick move it, **Enter** adds a point at the crosshair, and **Esc** gives the arrows back. **Back** asks before it discards changes you haven't saved.
 
@@ -265,21 +298,21 @@ The ride report shows after every ride. You also open it from [History](#history
 
 {{< shot "ride-report" "The ride report" >}}
 160 96 953 111
-160 221 953 40
-160 273 953 195
-160 482 436 68
-608 482 505 68
+160 222 953 101
+160 337 953 38
+160 389 953 193
 815 595 305 46
 1027 649 97 50
 {{< /shot >}}
 
 1. **Summary.** Distance, moving time, average power and training load (TSS).
-2. **More numbers.** Normalized power (NP), intensity (IF), max power, average cadence, average heart rate and elapsed time.
-3. **Power and heart rate.** Your power over the ride, coloured by zone, with your heart rate as a red line.
-4. **Laps.** The time, distance, power and heart rate of each lap.
-5. **Time in zones.** How long you rode in each power zone, from Z1 Recovery up.
-6. **Discard** deletes the ride. **Share** makes a ride card image. **Export .fit** saves a file for Strava, Garmin and others; **Export .gpx** is there too.
-7. **Save** keeps the ride in your history.
+2. **Progress.** What saving this ride earns: XP, and any new level, medal, achievement or mission stage. See [Progress](#progress-tab). Only shows right after a ride.
+3. **More numbers.** Normalized power (NP), intensity (IF), max power, average cadence, average heart rate and elapsed time.
+4. **Power and heart rate.** Your power over the ride, coloured by zone, with your heart rate as a red line.
+5. **Discard** deletes the ride. **Share** makes a ride card image. **Export .fit** saves a file for Strava, Garmin and others; **Export .gpx** is there too.
+6. **Save** keeps the ride in your history.
+
+Scroll down for two more cards: **Laps**, with the time, distance, power and heart rate of each lap, and **Time in zones**, how long you rode in each power zone, from Z1 Recovery up.
 
 After the FTP test, the report shows your estimated FTP, with **Use as FTP** to set it.
 
@@ -373,7 +406,7 @@ Older Tacx trainers without FTMS, such as the Vortex, Flow, Bushido, Genius, Neo
 ## Profile
 
 {{< shot "profile" "The profile screen" >}}
-312 40 250 40
+312 40 365 40
 310 97 520 50
 843 99 127 45
 310 160 660 60
@@ -383,7 +416,7 @@ Older Tacx trainers without FTMS, such as the Vortex, Flow, Bushido, Genius, Neo
 308 477 180 46
 {{< /shot >}}
 
-1. **Tabs.** **Rider** is your profile. **Sound** and **Graphics** are the settings: see below.
+1. **Tabs.** **Rider** is your profile. **Progress** is what your rides have earned. **Sound** and **Graphics** are the settings: see below.
 2. **Rider.** Your profile is stored only on this device.
 3. **Switch rider** picks another rider, or adds one: see [Who's riding?](#whos-riding).
 4. **Name** of the rider.
@@ -402,9 +435,27 @@ Older Tacx trainers without FTMS, such as the Vortex, Flow, Bushido, Genius, Neo
 563 465 154 45
 {{< /shot >}}
 
-1. **Riders.** Pick a rider to ride as them. Each has their own FTP, rides and settings.
+1. **Riders.** Pick a rider to ride as them. Each has their own FTP, rides and settings. The flame is their [week streak](#progress-tab).
 2. **Add rider.** Asks for a name and a colour, then FTP and weight, both optional. Up to 5 riders.
 3. **Manage profiles** opens [Profile](#profile).
+
+### Progress tab
+
+{{< shot "profile-progress" "The Progress tab of the profile screen" >}}
+306 96 662 78
+318 176 72 66
+406 176 424 84
+306 276 662 150
+306 435 662 204
+{{< /shot >}}
+
+1. **Level.** From 1 to 20. You earn 20 XP per kilometre, 50 XP per summit climbed from its foot, and 100 XP per completed workout.
+2. **Week streak.** How many weeks in a row, Monday to Sunday, you rode for at least 20 minutes. This week doesn't break the streak until it's over.
+3. **Medals.** One for each route you finished in a single ride, and one for each month whose mission you completed.
+4. **Mission of the month.** Three stages, the same for everyone, that open on days 1, 8 and 15. All of them stay open until the end of the month. Complete the three for a medal and that month's jersey colour.
+5. **Achievements.** 15 trophies, with how to earn each. Three are secret and show as **?** until you earn them.
+
+Rides you saved before this version count, but they can't earn what they didn't record, such as summits, sprints or riding at night. Rides on the simulated trainer don't count. If you delete a ride, you lose what it earned.
 
 ### Sound tab
 
@@ -443,6 +494,8 @@ The **Settings** button on the ride screen opens the same sound and graphics set
 
 1. **Preview.** Your rider on their bike, turning, with every choice shown at once.
 2. **Choices.** One row per part: head, glasses, jersey, pattern, shorts, shoes, skin, bike and bike colour. Scroll for the rest. The bike colour row only shows for the generic bike.
+
+Some jersey and bike colours are locked, and say how to get them: reach a level, or complete a month's mission. See [Progress](#progress-tab).
 
 Your rider's look is saved when you leave the screen.
 
