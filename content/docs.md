@@ -37,7 +37,7 @@ You don't have a trainer? **Try the demo** on the home screen rides with a simul
 7. **History.** Your past rides. The number is how many rides you have.
 8. **My rider.** Change how your rider looks. See [My rider](#my-rider).
 9. **Try the demo.** Rides with a simulated trainer, so you can try the app without one. Nothing is saved.
-10. **Credits.** Who made the app, and the licences.
+10. **Credits.** Who made the app, where the map data comes from, and the licences.
 11. **User guide.** Opens this page.
 
 Two things count as **things to check**: no trainer or power meter is connected, or your FTP is still the default 200 W. A heart rate strap, a cadence sensor or a controller that is off is listed, but doesn't count. You can always start a ride, whatever the checklist says. While your FTP is the default, Home also offers the 20-minute ramp test from time to time: pick **Later** to skip it.
@@ -244,25 +244,35 @@ To change a workout from the library, edit a copy of it.
 
 ## Routes
 
-{{< shot "routes" "The routes screen" >}}
-723 96 110 45
-844 96 112 45
-967 96 154 45
-160 153 960 52
-916 389 88 45
-160 445 960 83
-160 535 960 78
-1029 650 95 48
+{{< shot "routes" "The routes screen, on My routes, with the preview of a drawn route" >}}
+188 36 392 44
+843 96 110 45
+964 96 111 45
+1087 96 153 45
+40 153 714 46
+40 207 564 45
+623 261 131 45
+40 313 714 62
+702 322 44 44
+40 450 714 84
+770 153 470 486
+1042 164 184 45
+1148 648 95 50
 {{< /shot >}}
 
-1. **New route** opens the [route editor](#route-editor) to draw your own route. It needs a map pack with roads: until you add one, the button stays greyed out.
-2. **Import GPX** adds your own route from a `.gpx` file. A file without elevation data is ridden flat.
-3. **Import map pack** adds a map pack: the real terrain and roads around routes. Releases that include packs have them as `.ridepack` files on the [releases page](https://github.com/florianvazelle/Roulibrr/releases). Not in the web version. A message near the bottom says whether it worked.
-4. **Route.** Its length, how much climbing it has, and icons for the rest: a mountain for **real terrain** when a map pack covers it, then a box for a route that comes with the app (**bundled**), an arrow for one you **imported**, or a pencil for one you drew (**drawn**). Hold the mouse over an icon to read its name. Pick a route to select it; pick it again to ride it.
-5. **Edit** opens a route you drew in the route editor. Routes you imported or drew also have a **Delete** button.
-6. **Map packs** you added, with their size. **Delete** removes one.
-7. **Credits** for the map and elevation data.
-8. **Ride** starts the selected route.
+1. **Tabs.** **Favourites** has the routes you starred, **My routes** the ones you imported or drew, and **Library** the ones that come with the app. The number is how many routes each one has, whatever the filters.
+2. **New route** opens the [route editor](#route-editor) to draw your own route. It needs a map pack with roads: until you add one, the button stays greyed out.
+3. **Import GPX** adds your own route from a `.gpx` file, in **My routes**. A file without elevation data is ridden flat.
+4. **Import map pack** adds a map pack: the real terrain and roads around routes. Releases that include packs have them as `.ridepack` files on the [releases page](https://github.com/florianvazelle/Roulibrr/releases). Not in the web version. A message near the bottom says whether it worked.
+5. **Search** by name. Capital letters and accents don't matter.
+6. **Filters.** Filter by distance and climbing, and sort by the shortest, the longest or the most climbing.
+7. **Reset filters** clears the search, the filters and the sorting.
+8. **Route.** Its length and how much climbing it has. Pick a route to see its preview.
+9. **Star** a route to keep it in **Favourites** and, unless you sort the list, first in its tab. Each rider has their own favourites.
+10. **Map packs** you added, with their size, at the end of **My routes**. **Delete** removes one.
+11. **Preview** of the selected route: its length and climbing, its map, and its elevation profile with the altitudes, the distances and the [climb categories](#climb-categories). With a map pack there, the map shows the route in green, from the white dot, with the relief, the main roads and the bigger towns; without one, only the shape of the route.
+12. **Edit** opens a route you drew in the route editor. **Delete** removes a route you imported or drew.
+13. **Ride** starts the selected route.
 
 ## Route editor
 
